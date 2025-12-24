@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Pong WS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <div class="badge" id="roleBadge">Conectando...</div>
+      <div class="hint" id="hint">↑/↓ para mover • Celular: toque/arraste na sua metade</div>
+      <button id="hardResetBtn" class="btn ghost" type="button" title="Zera placar e volta pro lobby">Reset Geral</button>
+    </div>
+
+    <canvas id="game"></canvas>
+
+    <!-- Lobby / Overlays -->
+    <div id="overlay" class="overlay" aria-hidden="true">
+      <div class="panel">
+        <div class="title" id="panelTitle">Pong WS</div>
+        <div class="subtitle" id="panelSubtitle">Conectando...</div>
+
+        <div class="rows">
+          <div class="row">
+            <span>Jogador LEFT</span>
+            <span class="pill" id="leftPill">---</span>
+          </div>
+          <div class="row">
+            <span>Jogador RIGHT</span>
+            <span class="pill" id="rightPill">---</span>
+          </div>
+          <div class="row">
+            <span>Meta</span>
+            <span class="pill" id="winPill">--</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="readyBtn" class="btn primary" type="button">Estou pronto</button>
+          <button id="unreadyBtn" class="btn" type="button">Cancelar</button>
+        </div>
+
+        <div class="small" id="panelSmall">
+          Controles: ↑/↓ no teclado. No celular: toque/arraste na sua metade (cima = sobe, baixo = desce).
+        </div>
+      </div>
+    </div>
+
+    <script src="client.js" type="module"></script>
+  </body>
+</html>
